@@ -1,0 +1,18 @@
+# data & artifacts (large / generated)
+data/**/*.csv
+scored/**/*.csv
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.onnx
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# notebooks
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.vscode/
